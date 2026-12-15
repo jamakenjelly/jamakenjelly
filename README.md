@@ -14,6 +14,7 @@ ArkApi 3.56.
 
 | Plugin | What it does |
 |---|---|
+| [ASE-AllEngrams](https://github.com/jamakenjelly/ASE-AllEngrams) | Learn all engrams the easy way (based on the original All Engrams by Michidu). |
 | [ASE-ArkEventsRevival](https://github.com/jamakenjelly/ASE-ArkEventsRevival) | Brings back the seasonal events (Fear Evolved, Winter Wonderland, Love Evolved...) with event creatures, bosses, drops and Discord announcements. |
 | [ASE-ExtinctionEventManager](https://github.com/jamakenjelly/ASE-ExtinctionEventManager) | Extinction: cleans up stuck or wandering Orbital Supply Drop / Element Vein Horde creatures, blocks meteor showers, and drops meteors on bases built past the map edge. |
 | [ASE-ExtinctionNotify](https://github.com/jamakenjelly/ASE-ExtinctionNotify) | Extinction: announces Orbital Supply Drops and Element Veins with their tier and Lat/Lon. |
@@ -25,7 +26,6 @@ These run on my servers but are not public yet - the links only open for me.
 ### ARK: Survival Evolved (ArkApi 3.56)
 | Plugin | What it does | Status |
 |---|---|---|
-| [AllEngrams](https://github.com/jamakenjelly/ASE-AllEngrams) | (1.8) easy way to learn all engrams | Testing / unavailable |
 | [AntiMeshV8](https://github.com/jamakenjelly/ASE-AntiMeshV8) | Anti-mesh detection and rollback. Two triggers - past the collision buffer, or floating over a void - with a walking-on-collision exemption. Water is judged by ARK own immersion depth (the liquid-surface measure behind the walking-to-swimming transition) rather than movement mode, so shorelines and seated riders are classified correctly. Collision readings beyond MaxCredibleDepth are discarded as unreliable. Aquatics are never moved; their riders are checked on dismount. Attacks from behind collision deal no damage. Chat: /mesh8. Console: antimeshv8.reload. | Testing / unavailable |
 | [CheatPrevention](https://github.com/jamakenjelly/ASE-CheatPrevention) | Cheat detection: aim-pattern and hit-rate checks that log and alert (no kicks), plus a movement-speed stat check (MovementGuard, logs only until Kick is enabled). Writes per-hit CSV logs. | Testing / unavailable |
 | [ClusterLoginGuard](https://github.com/jamakenjelly/ASE-ClusterLoginGuard) | One login per Steam/Epic ID across the cluster. A second login attempt while the first session is still live is refused, telling the player which map to log out of first; if two are ever live at once anyway, both are closed. | Testing / unavailable |
