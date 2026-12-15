@@ -14,10 +14,10 @@ ArkApi 3.56.
 
 | Plugin | What it does |
 |---|---|
-| [ASE-PluginCrashManager](https://github.com/jamakenjelly/ASE-PluginCrashManager) | Saves the world and restarts the server when it crashes (based on Michidu's original). |
+| [ASE-PluginCrashManager](https://github.com/jamakenjelly/ASE-PluginCrashManager) | Saves the world and restarts the server when it crashes (based on the original in ArkServerApi/ASE-Plugins). |
 | [ASE-IdleServerOptimizer](https://github.com/jamakenjelly/ASE-IdleServerOptimizer) | Lowers the tick rate while no one is online to cut idle CPU, without pausing breeding. |
 | [ASE-NoArtifactCrates](https://github.com/jamakenjelly/ASE-NoArtifactCrates) | Removes cave artifact crates so they can't block passages. |
-| [ASE-AllEngrams](https://github.com/jamakenjelly/ASE-AllEngrams) | Learn all engrams the easy way (based on the original All Engrams by Michidu). |
+| [ASE-AllEngrams](https://github.com/jamakenjelly/ASE-AllEngrams) | Learn all engrams the easy way (based on the original in ArkServerApi/ASE-Plugins). |
 | [ASE-ArkEventsRevival](https://github.com/jamakenjelly/ASE-ArkEventsRevival) | Brings back the seasonal events (Fear Evolved, Winter Wonderland, Love Evolved...) with event creatures, bosses, drops and Discord announcements. |
 | [ASE-ExtinctionEventManager](https://github.com/jamakenjelly/ASE-ExtinctionEventManager) | Extinction: cleans up stuck or wandering Orbital Supply Drop / Element Vein Horde creatures, blocks meteor showers, and drops meteors on bases built past the map edge. |
 | [ASE-ExtinctionNotify](https://github.com/jamakenjelly/ASE-ExtinctionNotify) | Extinction: announces Orbital Supply Drops and Element Veins with their tier and Lat/Lon. |
@@ -28,7 +28,7 @@ AsaApi.
 
 | Plugin | What it does |
 |---|---|
-| [ASA-PluginCrashManager](https://github.com/jamakenjelly/ASA-PluginCrashManager) | Saves the world and restarts the server when it crashes (port of Michidu's original). |
+| [ASA-PluginCrashManager](https://github.com/jamakenjelly/ASA-PluginCrashManager) | Saves the world and restarts the server when it crashes (port of the original in ArkServerApi/ASE-Plugins). |
 | [ASA-IdleServerOptimizer](https://github.com/jamakenjelly/ASA-IdleServerOptimizer) | Lowers the tick rate while no one is online to cut idle CPU, without pausing breeding. |
 
 ## Private plugins (testing / unavailable)
