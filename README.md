@@ -14,11 +14,20 @@ ArkApi 3.56.
 
 | Plugin | What it does |
 |---|---|
+| [ASE-IdleServerOptimizer](https://github.com/jamakenjelly/ASE-IdleServerOptimizer) | Lowers the tick rate while no one is online to cut idle CPU, without pausing breeding. |
+| [ASE-NoArtifactCrates](https://github.com/jamakenjelly/ASE-NoArtifactCrates) | Removes cave artifact crates so they can't block passages. |
 | [ASE-AllEngrams](https://github.com/jamakenjelly/ASE-AllEngrams) | Learn all engrams the easy way (based on the original All Engrams by Michidu). |
 | [ASE-ArkEventsRevival](https://github.com/jamakenjelly/ASE-ArkEventsRevival) | Brings back the seasonal events (Fear Evolved, Winter Wonderland, Love Evolved...) with event creatures, bosses, drops and Discord announcements. |
 | [ASE-ExtinctionEventManager](https://github.com/jamakenjelly/ASE-ExtinctionEventManager) | Extinction: cleans up stuck or wandering Orbital Supply Drop / Element Vein Horde creatures, blocks meteor showers, and drops meteors on bases built past the map edge. |
 | [ASE-ExtinctionNotify](https://github.com/jamakenjelly/ASE-ExtinctionNotify) | Extinction: announces Orbital Supply Drops and Element Veins with their tier and Lat/Lon. |
 | [ASE-ExtinctionProtection](https://github.com/jamakenjelly/ASE-ExtinctionProtection) | Extinction: stops tamed dinos from damaging OSD crates and Element Veins (gatherers still allowed). |
+
+## ARK: Survival Ascended (ASA) plugins
+AsaApi.
+
+| Plugin | What it does |
+|---|---|
+| [ASA-IdleServerOptimizer](https://github.com/jamakenjelly/ASA-IdleServerOptimizer) | Lowers the tick rate while no one is online to cut idle CPU, without pausing breeding. |
 
 ## Private plugins (testing / unavailable)
 These run on my servers but are not public yet - the links only open for me.
@@ -41,13 +50,11 @@ These run on my servers but are not public yet - the links only open for me.
 | [Gen2BiomeNotifier](https://github.com/jamakenjelly/ASE-Gen2BiomeNotifier) | Announces which resource (Ambergris, Crystal, Sulfur, Element Shards, Obsidian, Oil, Element Dust, Black Pearls) is currently available from Genesis Part 2's Space biome asteroids, with its map location, whenever a new one appears. | Testing / unavailable |
 | [GenesisMissionAutoComplete](https://github.com/jamakenjelly/ASE-GenesisMissionAutoComplete) | Starting a Genesis mission records it as completed for that player, with no loot and without ending the run - they can still play it, fail it, or walk away. The ascension boss fights on both Genesis maps are excluded. Silent: no chat, no commands. | Testing / unavailable |
 | [HandcuffTimeout](https://github.com/jamakenjelly/ASE-HandcuffTimeout) | Player types /cuffed to start a countdown (kills them if still restrained when it expires) or /uncufed to cancel it early. Stops indefinite handcuff griefing. | Testing / unavailable |
-| [IdleServerOptimizer](https://github.com/jamakenjelly/ASE-IdleServerOptimizer) | Lowers the server's tick rate while no players are connected to reduce idle CPU usage, without pausing dino breeding/growth. Restores full speed the moment a player connects. | Testing / unavailable |
 | [ItemWeightReduction](https://github.com/jamakenjelly/ASE-ItemWeightReduction) | Reduces item carry weight by a configurable percentage, globally or per item class, applied when items are created. | Testing / unavailable |
 | [Lottery](https://github.com/jamakenjelly/ASE-Lottery) | Shared MySQL ArkShop-points lottery with a random bonus | Testing / unavailable |
 | [ModifiedSpawnLevelDistribution](https://github.com/jamakenjelly/ASE-ModifiedSpawnLevelDistribution) | Raises the chance of higher-level wild creature spawns using temporary, Aquatica-safe level-distribution overrides. FixedSpawnLevels can also force a specific species to always spawn at one exact level (e.g. Strider only ever spawns at 150). | Testing / unavailable |
 | [MutationChanceBooster](https://github.com/jamakenjelly/ASE-MutationChanceBooster) | Gives bred baby dinos an extra, independent per-side chance to roll one bonus mutation point, capped at your server's mutation limit. | Testing / unavailable |
 | [NameChanger](https://github.com/jamakenjelly/ASE-NameChanger) | Validates player character names, tribe names and dino names against disallowed patterns, blocking or auto-renaming to a random approved name. | Testing / unavailable |
-| [NoArtifactCrates](https://github.com/jamakenjelly/ASE-NoArtifactCrates) | Removes artifact pedestal crates from caves so they cannot block passages. Sweeps on a timer because they respawn. Artifacts are expected to be obtained from drops and creatures instead. | Testing / unavailable |
 | [NoBuildNearLandmarks](https://github.com/jamakenjelly/ASE-NoBuildNearLandmarks) | Blocks structure placement near map-owned landmark actors (obelisks, tribute/mission terminals, player spawn points). Split out of PVPVE's build-restriction feature so it runs independently. | Testing / unavailable |
 | [OfflinePlayerCleanup](https://github.com/jamakenjelly/ASE-OfflinePlayerCleanup) | Automatically removes a sleeping player body after too many offline days, or immediately if the player transferred to another map. Tracks online/offline status, current map, and last-online time in a shared MySQL table across the cluster. Requires libmysql.dll, libssl-1_1-x64.dll and libcrypto-1_1-x64.dll next to the DLL. | Testing / unavailable |
 | [PluginCrashManager](https://github.com/jamakenjelly/ASE-PluginCrashManager) | Detects server crashes, saves the world, and automatically restarts the server. | Testing / unavailable |
@@ -73,7 +80,6 @@ These run on my servers but are not public yet - the links only open for me.
 |---|---|---|
 | [CrossChat](https://github.com/jamakenjelly/ASA-CrossChat) | Relays global chat between every server in the cluster via a shared MySQL table. Server name auto-derived from the map. Local chat is never blocked. | Testing / unavailable |
 | [GenesisMissionAutoComplete](https://github.com/jamakenjelly/ASA-GenesisMissionAutoComplete) | Starting a Genesis mission records it as completed for that player, with no loot and without ending the run - they can still play it, fail it, or walk away. The ascension boss fights on both Genesis maps are excluded. Silent apart from one message when the mission ends. ASA port of the ASE plugin. | Testing / unavailable |
-| [IdleServerOptimizer](https://github.com/jamakenjelly/ASA-IdleServerOptimizer) | Lowers the server's tick rate while no players are connected to reduce idle CPU usage, without pausing dino breeding/growth. Restores full speed the moment a player connects. | Testing / unavailable |
 | [ItemIdDump](https://github.com/jamakenjelly/ASA-ItemIdDump) | Writes the game's master item list (item names and their ID numbers) to item-ids.json once the server has loaded. Read-only. | Testing / unavailable |
 | [PluginCrashManager](https://github.com/jamakenjelly/ASA-PluginCrashManager) | Detects server crashes, saves the world, and automatically restarts the server. | Testing / unavailable |
 
