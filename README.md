@@ -14,6 +14,7 @@ ArkApi 3.56.
 
 | Plugin | What it does |
 |---|---|
+| [ASE-PluginCrashManager](https://github.com/jamakenjelly/ASE-PluginCrashManager) | Saves the world and restarts the server when it crashes (based on Michidu's original). |
 | [ASE-IdleServerOptimizer](https://github.com/jamakenjelly/ASE-IdleServerOptimizer) | Lowers the tick rate while no one is online to cut idle CPU, without pausing breeding. |
 | [ASE-NoArtifactCrates](https://github.com/jamakenjelly/ASE-NoArtifactCrates) | Removes cave artifact crates so they can't block passages. |
 | [ASE-AllEngrams](https://github.com/jamakenjelly/ASE-AllEngrams) | Learn all engrams the easy way (based on the original All Engrams by Michidu). |
@@ -27,6 +28,7 @@ AsaApi.
 
 | Plugin | What it does |
 |---|---|
+| [ASA-PluginCrashManager](https://github.com/jamakenjelly/ASA-PluginCrashManager) | Saves the world and restarts the server when it crashes (port of Michidu's original). |
 | [ASA-IdleServerOptimizer](https://github.com/jamakenjelly/ASA-IdleServerOptimizer) | Lowers the tick rate while no one is online to cut idle CPU, without pausing breeding. |
 
 ## Private plugins (testing / unavailable)
@@ -57,7 +59,6 @@ These run on my servers but are not public yet - the links only open for me.
 | [NameChanger](https://github.com/jamakenjelly/ASE-NameChanger) | Validates player character names, tribe names and dino names against disallowed patterns, blocking or auto-renaming to a random approved name. | Testing / unavailable |
 | [NoBuildNearLandmarks](https://github.com/jamakenjelly/ASE-NoBuildNearLandmarks) | Blocks structure placement near map-owned landmark actors (obelisks, tribute/mission terminals, player spawn points). Split out of PVPVE's build-restriction feature so it runs independently. | Testing / unavailable |
 | [OfflinePlayerCleanup](https://github.com/jamakenjelly/ASE-OfflinePlayerCleanup) | Automatically removes a sleeping player body after too many offline days, or immediately if the player transferred to another map. Tracks online/offline status, current map, and last-online time in a shared MySQL table across the cluster. Requires libmysql.dll, libssl-1_1-x64.dll and libcrypto-1_1-x64.dll next to the DLL. | Testing / unavailable |
-| [PluginCrashManager](https://github.com/jamakenjelly/ASE-PluginCrashManager) | Detects server crashes, saves the world, and automatically restarts the server. | Testing / unavailable |
 | [ResourcePuller](https://github.com/jamakenjelly/ASE-ResourcePuller) | Create a "pull" folder in a structure's inventory (ARK's own "New Folder" button), drop a blueprint/engram in it, then use /p <amount> - it pulls the raw resources needed to craft that many from nearby owned structures and tamed dinos into whichever structure you're currently accessing. | Testing / unavailable |
 | [SimpleDino](https://github.com/jamakenjelly/ASE-SimpleDino) | Dino stat display (/show), stat-tag renaming (/renamedino), ranged baby claiming (/claim) with configurable claim settings, a force-cuddle-only imprint-request override, baby trough feeding at any maturation, shortened Cryo Cooldown, and rider-based imprint/owner transfer. Replaces the standalone SimpleDinoStats, BabyTroughFeeding, CryoCooldown, and RiderImprintTransfer plugins. | Testing / unavailable |
 | [SteamNameMask](https://github.com/jamakenjelly/ASE-SteamNameMask) | Reports a fixed placeholder name to Steam's game-server player list, so A2S_PLAYER scrapers cannot see who is online. In-game names are untouched. | Testing / unavailable |
@@ -81,7 +82,6 @@ These run on my servers but are not public yet - the links only open for me.
 | [CrossChat](https://github.com/jamakenjelly/ASA-CrossChat) | Relays global chat between every server in the cluster via a shared MySQL table. Server name auto-derived from the map. Local chat is never blocked. | Testing / unavailable |
 | [GenesisMissionAutoComplete](https://github.com/jamakenjelly/ASA-GenesisMissionAutoComplete) | Starting a Genesis mission records it as completed for that player, with no loot and without ending the run - they can still play it, fail it, or walk away. The ascension boss fights on both Genesis maps are excluded. Silent apart from one message when the mission ends. ASA port of the ASE plugin. | Testing / unavailable |
 | [ItemIdDump](https://github.com/jamakenjelly/ASA-ItemIdDump) | Writes the game's master item list (item names and their ID numbers) to item-ids.json once the server has loaded. Read-only. | Testing / unavailable |
-| [PluginCrashManager](https://github.com/jamakenjelly/ASA-PluginCrashManager) | Detects server crashes, saves the world, and automatically restarts the server. | Testing / unavailable |
 
 ---
 Browse by game: [ASE repos](https://github.com/jamakenjelly?tab=repositories&q=topic%3Aase) · [ASA repos](https://github.com/jamakenjelly?tab=repositories&q=topic%3Aasa)
