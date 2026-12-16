@@ -33,6 +33,44 @@ ArkApi 3.56.
 | [ASE-ExtinctionEventManager](https://github.com/jamakenjelly/ASE-ExtinctionEventManager) | Extinction: cleans up stuck or wandering Orbital Supply Drop / Element Vein Horde creatures, blocks meteor showers, and drops meteors on bases built past the map edge. |
 | [ASE-ExtinctionNotify](https://github.com/jamakenjelly/ASE-ExtinctionNotify) | Extinction: announces Orbital Supply Drops and Element Veins with their tier and Lat/Lon. |
 | [ASE-ExtinctionProtection](https://github.com/jamakenjelly/ASE-ExtinctionProtection) | Extinction: stops tamed dinos from damaging OSD crates and Element Veins (gatherers still allowed). |
+| [ASE-AntiMeshV8](https://github.com/jamakenjelly/ASE-AntiMeshV8) | Anti-mesh detection and rollback. Two triggers - past the collision buffer, or floating over a void - with a walking-on-collision exemption. Water is judged... |
+| [ASE-CheatPrevention](https://github.com/jamakenjelly/ASE-CheatPrevention) | Cheat detection: aim-pattern and hit-rate checks that log and alert (no kicks), plus a movement-speed stat check (MovementGuard, logs only until Kick is... |
+| [ASE-ClusterLoginGuard](https://github.com/jamakenjelly/ASE-ClusterLoginGuard) | One login per Steam/Epic ID across the cluster. A second login attempt while the first session is still live is refused, telling the player which map to log... |
+| [ASE-CraftSpeed](https://github.com/jamakenjelly/ASE-CraftSpeed) | Speeds up crafting in structures - forges, fabricators, chem benches, replicators, terminals - by hooking UPrimalInventoryComponent.GetCraftingSpeed. Global... |
+| [ASE-CrossBan](https://github.com/jamakenjelly/ASE-CrossBan) | Bans a player, or an IP address directly, across every server in the cluster at once, using a shared MySQL table. Ban key works for both Steam and Epic... |
+| [ASE-CrossChat](https://github.com/jamakenjelly/ASE-CrossChat) | Relays global chat between every server in the cluster via a shared MySQL table. Server name auto-derived from the map. Local chat is never blocked. |
+| [ASE-DamageNumbers](https://github.com/jamakenjelly/ASE-DamageNumbers) | Floating damage text coloured per viewer - green for damage you caused, red for everyone else's. Split out of DamageAdjuster; carries only the damage text. |
+| [ASE-DeathCacheRetriever](https://github.com/jamakenjelly/ASE-DeathCacheRetriever) | A player recovers their OWN death bag or corpse: the items are moved into their inventory rather than the player teleported to the body. Ownership is read... |
+| [ASE-DinoHarvestFilter](https://github.com/jamakenjelly/ASE-DinoHarvestFilter) | Whitelist what an allow-listed dino (default: Tek Strider) is allowed to keep. Create a folder in the dino's inventory (default name 'harvest') and drag in... |
+| [ASE-Farm](https://github.com/jamakenjelly/ASE-Farm) | Allows explicitly whitelisted carried dinos to attack and harvest while preventing creature damage. |
+| [ASE-FillFertilizer](https://github.com/jamakenjelly/ASE-FillFertilizer) | /fert tops up every owned crop plot in range with Fertilizer, pooled from the player's own inventory and any nearby owned Dung Beetle. Same even-split... |
+| [ASE-FillTurret](https://github.com/jamakenjelly/ASE-FillTurret) | Chat command that pools ammo from the player's inventory and nearby storage containers, then evenly redistributes it (one full stack per turret by default)... |
+| [ASE-Gen2BiomeNotifier](https://github.com/jamakenjelly/ASE-Gen2BiomeNotifier) | Announces which resource (Ambergris, Crystal, Sulfur, Element Shards, Obsidian, Oil, Element Dust, Black Pearls) is currently available from Genesis Part... |
+| [ASE-GenesisMissionAutoComplete](https://github.com/jamakenjelly/ASE-GenesisMissionAutoComplete) | Starting a Genesis mission records it as completed for that player, with no loot and without ending the run - they can still play it, fail it, or walk away.... |
+| [ASE-HandcuffTimeout](https://github.com/jamakenjelly/ASE-HandcuffTimeout) | Player types /cuffed to start a countdown (kills them if still restrained when it expires) or /uncufed to cancel it early. Stops indefinite handcuff griefing. |
+| [ASE-ItemIdDump](https://github.com/jamakenjelly/ASE-ItemIdDump) | Writes the game's master item list (item names and their ID numbers) to item-ids.json once the server has loaded. Read-only. |
+| [ASE-ItemWeightReduction](https://github.com/jamakenjelly/ASE-ItemWeightReduction) | Reduces item carry weight by a configurable percentage, globally or per item class, applied when items are created. |
+| [ASE-Lottery](https://github.com/jamakenjelly/ASE-Lottery) | Shared MySQL ArkShop-points lottery with a random bonus |
+| [ASE-ModifiedSpawnLevelDistribution](https://github.com/jamakenjelly/ASE-ModifiedSpawnLevelDistribution) | Raises the chance of higher-level wild creature spawns using temporary, Aquatica-safe level-distribution overrides. FixedSpawnLevels can also force a... |
+| [ASE-MutationChanceBooster](https://github.com/jamakenjelly/ASE-MutationChanceBooster) | Gives bred baby dinos an extra, independent per-side chance to roll one bonus mutation point, capped at your server's mutation limit. |
+| [ASE-NameChanger](https://github.com/jamakenjelly/ASE-NameChanger) | Validates player character names, tribe names and dino names against disallowed patterns, blocking or auto-renaming to a random approved name. |
+| [ASE-NoBuildNearLandmarks](https://github.com/jamakenjelly/ASE-NoBuildNearLandmarks) | Blocks structure placement near map-owned landmark actors (obelisks, tribute/mission terminals, player spawn points). Split out of PVPVE's build-restriction... |
+| [ASE-OfflinePlayerCleanup](https://github.com/jamakenjelly/ASE-OfflinePlayerCleanup) | Automatically removes a sleeping player body after too many offline days, or immediately if the player transferred to another map. Tracks online/offline... |
+| [ASE-ResourcePuller](https://github.com/jamakenjelly/ASE-ResourcePuller) | Create a "pull" folder in a structure's inventory (ARK's own "New Folder" button), drop a blueprint/engram in it, then use /p <amount> - it pulls the raw... |
+| [ASE-SimpleDino](https://github.com/jamakenjelly/ASE-SimpleDino) | Dino stat display (/show), stat-tag renaming (/renamedino), ranged baby claiming (/claim) with configurable claim settings, a force-cuddle-only... |
+| [ASE-SteamNameMask](https://github.com/jamakenjelly/ASE-SteamNameMask) | Reports a fixed placeholder name to Steam's game-server player list, so A2S_PLAYER scrapers cannot see who is online. In-game names are untouched. |
+| [ASE-StorageLink](https://github.com/jamakenjelly/ASE-StorageLink) | Turns a vault into a sorting hopper for Tek Dedicated Storage. /linkstorage renames the container you are standing at, and from then on anything put in it... |
+| [ASE-StriderBlacklist](https://github.com/jamakenjelly/ASE-StriderBlacklist) | Controls what an allow-listed dino (default: Tek Strider) is allowed to keep from harvesting. Create a folder in the dino's inventory (default 'harvest')... |
+| [ASE-StriderCryo](https://github.com/jamakenjelly/ASE-StriderCryo) | Adds a /podstrider command that puts a tamed, allow-listed dino (default: Tek Strider) into an empty cryopod the player ALREADY owns - one is never created,... |
+| [ASE-StructureCollision](https://github.com/jamakenjelly/ASE-StructureCollision) | Lets structures be placed against and into world collision (caves, cliffs). A moment after placement it checks whether a shot from the player's position... |
+| [ASE-TrackWildDino](https://github.com/jamakenjelly/ASE-TrackWildDino) | /twd <species> [level] draws a floating name/level tag above matching wild dinos map-wide (up to 10), falling back to the closest-level match if no exact... |
+| [ASE-TransferBufferGuard](https://github.com/jamakenjelly/ASE-TransferBufferGuard) | Mitigates the Outgoing Reliable Buffer Overflow crash on server transfer by capping engram count, and optionally handling item overflow via ARK's native... |
+| [ASE-TurretCorpsePassThrough](https://github.com/jamakenjelly/ASE-TurretCorpsePassThrough) | Turret shots pass through dead dinos and dead players instead of being soaked up by the body, so they reach the live target behind it. |
+| [ASE-WeatherWarning](https://github.com/jamakenjelly/ASE-WeatherWarning) | Detects weather event start functions, displays HUD notifications, and can block selected weather events. |
+| [ASE-WeekendRates](https://github.com/jamakenjelly/ASE-WeekendRates) | Weekend rate factors that rebase on Genesis mission and map multiplier changes instead of overwriting them. |
+| [ASE-WelcomeMessage](https://github.com/jamakenjelly/ASE-WelcomeMessage) | Sends a configurable welcome chat message to a player on login, with {0} replaced by their character name. |
+| [ASE-WildDinoRecolor](https://github.com/jamakenjelly/ASE-WildDinoRecolor) | Recolors wild dino spawns using only valid ARK Color IDs (skips the 101-200 gap that renders black/invisible). Every region gets its own random pick by... |
+| [ASE-ZenSpyglass](https://github.com/jamakenjelly/ASE-ZenSpyglass) | Shows compact creature level-point stats and player GPS while visibly aiming at a living dino. |
 
 ## ARK: Survival Ascended (ASA) plugins
 AsaApi.
@@ -41,58 +79,9 @@ AsaApi.
 |---|---|
 | [ASA-PluginCrashManager](https://github.com/jamakenjelly/ASA-PluginCrashManager) | Saves the world and restarts the server when it crashes (port of the original in ArkServerApi/ASE-Plugins). |
 | [ASA-IdleServerOptimizer](https://github.com/jamakenjelly/ASA-IdleServerOptimizer) | Lowers the tick rate while no one is online to cut idle CPU, without pausing breeding. |
-
-## Private plugins (tested and working)
-These run on my servers or are still being built, and are not public yet - the links only open for me.
-
-### ARK: Survival Evolved (ArkApi 3.56)
-| Plugin | What it does | Status |
-|---|---|---|
-| [AntiMeshV8](https://github.com/jamakenjelly/ASE-AntiMeshV8) | Anti-mesh detection and rollback. Two triggers - past the collision buffer, or floating over a void - with a walking-on-collision exemption. Water is judged... | Tested and working |
-| [CheatPrevention](https://github.com/jamakenjelly/ASE-CheatPrevention) | Cheat detection: aim-pattern and hit-rate checks that log and alert (no kicks), plus a movement-speed stat check (MovementGuard, logs only until Kick is... | Tested and working |
-| [ClusterLoginGuard](https://github.com/jamakenjelly/ASE-ClusterLoginGuard) | One login per Steam/Epic ID across the cluster. A second login attempt while the first session is still live is refused, telling the player which map to log... | Tested and working |
-| [CraftSpeed](https://github.com/jamakenjelly/ASE-CraftSpeed) | Speeds up crafting in structures - forges, fabricators, chem benches, replicators, terminals - by hooking UPrimalInventoryComponent.GetCraftingSpeed. Global... | Tested and working |
-| [CrossBan](https://github.com/jamakenjelly/ASE-CrossBan) | Bans a player, or an IP address directly, across every server in the cluster at once, using a shared MySQL table. Ban key works for both Steam and Epic... | Tested and working |
-| [CrossChat](https://github.com/jamakenjelly/ASE-CrossChat) | Relays global chat between every server in the cluster via a shared MySQL table. Server name auto-derived from the map. Local chat is never blocked. | Tested and working |
-| [DamageNumbers](https://github.com/jamakenjelly/ASE-DamageNumbers) | Floating damage text coloured per viewer - green for damage you caused, red for everyone else's. Split out of DamageAdjuster; carries only the damage text. | Tested and working |
-| [DeathCacheRetriever](https://github.com/jamakenjelly/ASE-DeathCacheRetriever) | A player recovers their OWN death bag or corpse: the items are moved into their inventory rather than the player teleported to the body. Ownership is read... | Tested and working |
-| [DinoHarvestFilter](https://github.com/jamakenjelly/ASE-DinoHarvestFilter) | Whitelist what an allow-listed dino (default: Tek Strider) is allowed to keep. Create a folder in the dino's inventory (default name 'harvest') and drag in... | Tested and working |
-| [Farm](https://github.com/jamakenjelly/ASE-Farm) | Allows explicitly whitelisted carried dinos to attack and harvest while preventing creature damage. | Tested and working |
-| [FillFertilizer](https://github.com/jamakenjelly/ASE-FillFertilizer) | /fert tops up every owned crop plot in range with Fertilizer, pooled from the player's own inventory and any nearby owned Dung Beetle. Same even-split... | Tested and working |
-| [FillTurret](https://github.com/jamakenjelly/ASE-FillTurret) | Chat command that pools ammo from the player's inventory and nearby storage containers, then evenly redistributes it (one full stack per turret by default)... | Tested and working |
-| [Gen2BiomeNotifier](https://github.com/jamakenjelly/ASE-Gen2BiomeNotifier) | Announces which resource (Ambergris, Crystal, Sulfur, Element Shards, Obsidian, Oil, Element Dust, Black Pearls) is currently available from Genesis Part... | Tested and working |
-| [GenesisMissionAutoComplete](https://github.com/jamakenjelly/ASE-GenesisMissionAutoComplete) | Starting a Genesis mission records it as completed for that player, with no loot and without ending the run - they can still play it, fail it, or walk away.... | Tested and working |
-| [HandcuffTimeout](https://github.com/jamakenjelly/ASE-HandcuffTimeout) | Player types /cuffed to start a countdown (kills them if still restrained when it expires) or /uncufed to cancel it early. Stops indefinite handcuff griefing. | Tested and working |
-| [ItemIdDump](https://github.com/jamakenjelly/ASE-ItemIdDump) | Writes the game's master item list (item names and their ID numbers) to item-ids.json once the server has loaded. Read-only. | Tested and working |
-| [ItemWeightReduction](https://github.com/jamakenjelly/ASE-ItemWeightReduction) | Reduces item carry weight by a configurable percentage, globally or per item class, applied when items are created. | Tested and working |
-| [Lottery](https://github.com/jamakenjelly/ASE-Lottery) | Shared MySQL ArkShop-points lottery with a random bonus | Tested and working |
-| [ModifiedSpawnLevelDistribution](https://github.com/jamakenjelly/ASE-ModifiedSpawnLevelDistribution) | Raises the chance of higher-level wild creature spawns using temporary, Aquatica-safe level-distribution overrides. FixedSpawnLevels can also force a... | Tested and working |
-| [MutationChanceBooster](https://github.com/jamakenjelly/ASE-MutationChanceBooster) | Gives bred baby dinos an extra, independent per-side chance to roll one bonus mutation point, capped at your server's mutation limit. | Tested and working |
-| [NameChanger](https://github.com/jamakenjelly/ASE-NameChanger) | Validates player character names, tribe names and dino names against disallowed patterns, blocking or auto-renaming to a random approved name. | Tested and working |
-| [NoBuildNearLandmarks](https://github.com/jamakenjelly/ASE-NoBuildNearLandmarks) | Blocks structure placement near map-owned landmark actors (obelisks, tribute/mission terminals, player spawn points). Split out of PVPVE's build-restriction... | Tested and working |
-| [OfflinePlayerCleanup](https://github.com/jamakenjelly/ASE-OfflinePlayerCleanup) | Automatically removes a sleeping player body after too many offline days, or immediately if the player transferred to another map. Tracks online/offline... | Tested and working |
-| [ResourcePuller](https://github.com/jamakenjelly/ASE-ResourcePuller) | Create a "pull" folder in a structure's inventory (ARK's own "New Folder" button), drop a blueprint/engram in it, then use /p <amount> - it pulls the raw... | Tested and working |
-| [SimpleDino](https://github.com/jamakenjelly/ASE-SimpleDino) | Dino stat display (/show), stat-tag renaming (/renamedino), ranged baby claiming (/claim) with configurable claim settings, a force-cuddle-only... | Tested and working |
-| [SteamNameMask](https://github.com/jamakenjelly/ASE-SteamNameMask) | Reports a fixed placeholder name to Steam's game-server player list, so A2S_PLAYER scrapers cannot see who is online. In-game names are untouched. | Tested and working |
-| [StorageLink](https://github.com/jamakenjelly/ASE-StorageLink) | Turns a vault into a sorting hopper for Tek Dedicated Storage. /linkstorage renames the container you are standing at, and from then on anything put in it... | Tested and working |
-| [StriderBlacklist](https://github.com/jamakenjelly/ASE-StriderBlacklist) | Controls what an allow-listed dino (default: Tek Strider) is allowed to keep from harvesting. Create a folder in the dino's inventory (default 'harvest')... | Tested and working |
-| [StriderCryo](https://github.com/jamakenjelly/ASE-StriderCryo) | Adds a /podstrider command that puts a tamed, allow-listed dino (default: Tek Strider) into an empty cryopod the player ALREADY owns - one is never created,... | Tested and working |
-| [StructureCollision](https://github.com/jamakenjelly/ASE-StructureCollision) | Lets structures be placed against and into world collision (caves, cliffs). A moment after placement it checks whether a shot from the player's position... | Tested and working |
-| [TrackWildDino](https://github.com/jamakenjelly/ASE-TrackWildDino) | /twd <species> [level] draws a floating name/level tag above matching wild dinos map-wide (up to 10), falling back to the closest-level match if no exact... | Tested and working |
-| [TransferBufferGuard](https://github.com/jamakenjelly/ASE-TransferBufferGuard) | Mitigates the Outgoing Reliable Buffer Overflow crash on server transfer by capping engram count, and optionally handling item overflow via ARK's native... | Tested and working |
-| [TurretCorpsePassThrough](https://github.com/jamakenjelly/ASE-TurretCorpsePassThrough) | Turret shots pass through dead dinos and dead players instead of being soaked up by the body, so they reach the live target behind it. | Tested and working |
-| [WeatherWarning](https://github.com/jamakenjelly/ASE-WeatherWarning) | Detects weather event start functions, displays HUD notifications, and can block selected weather events. | Tested and working |
-| [WeekendRates](https://github.com/jamakenjelly/ASE-WeekendRates) | Weekend rate factors that rebase on Genesis mission and map multiplier changes instead of overwriting them. | Tested and working |
-| [WelcomeMessage](https://github.com/jamakenjelly/ASE-WelcomeMessage) | Sends a configurable welcome chat message to a player on login, with {0} replaced by their character name. | Tested and working |
-| [WildDinoRecolor](https://github.com/jamakenjelly/ASE-WildDinoRecolor) | Recolors wild dino spawns using only valid ARK Color IDs (skips the 101-200 gap that renders black/invisible). Every region gets its own random pick by... | Tested and working |
-| [ZenSpyglass](https://github.com/jamakenjelly/ASE-ZenSpyglass) | Shows compact creature level-point stats and player GPS while visibly aiming at a living dino. | Tested and working |
-
-### ARK: Survival Ascended (AsaApi)
-| Plugin | What it does | Status |
-|---|---|---|
-| [CrossChat](https://github.com/jamakenjelly/ASA-CrossChat) | Relays global chat between every server in the cluster via a shared MySQL table. Server name auto-derived from the map. Local chat is never blocked. | Tested and working |
-| [GenesisMissionAutoComplete](https://github.com/jamakenjelly/ASA-GenesisMissionAutoComplete) | Starting a Genesis mission records it as completed for that player, with no loot and without ending the run - they can still play it, fail it, or walk away.... | Tested and working |
-| [ItemIdDump](https://github.com/jamakenjelly/ASA-ItemIdDump) | Writes the game's master item list (item names and their ID numbers) to item-ids.json once the server has loaded. Read-only. | Tested and working |
+| [ASA-CrossChat](https://github.com/jamakenjelly/ASA-CrossChat) | Relays global chat between every server in the cluster via a shared MySQL table. Server name auto-derived from the map. Local chat is never blocked. |
+| [ASA-GenesisMissionAutoComplete](https://github.com/jamakenjelly/ASA-GenesisMissionAutoComplete) | Starting a Genesis mission records it as completed for that player, with no loot and without ending the run - they can still play it, fail it, or walk away.... |
+| [ASA-ItemIdDump](https://github.com/jamakenjelly/ASA-ItemIdDump) | Writes the game's master item list (item names and their ID numbers) to item-ids.json once the server has loaded. Read-only. |
 
 ---
 Browse by game: [ASE repos](https://github.com/jamakenjelly?tab=repositories&q=topic%3Aase) · [ASA repos](https://github.com/jamakenjelly?tab=repositories&q=topic%3Aasa)
