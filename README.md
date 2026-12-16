@@ -52,7 +52,6 @@ ArkApi 3.56.
 | [ASE-TransferBufferGuard](https://github.com/jamakenjelly/ASE-TransferBufferGuard) | Mitigates the Outgoing Reliable Buffer Overflow crash on server transfer by capping engram count, and optionally handling item overflow via ARK's native... |
 | [ASE-TurretCorpsePassThrough](https://github.com/jamakenjelly/ASE-TurretCorpsePassThrough) | Turret shots pass through dead dinos and dead players instead of being soaked up by the body, so they reach the live target behind it. |
 | [ASE-WeatherWarning](https://github.com/jamakenjelly/ASE-WeatherWarning) | Detects weather event start functions, displays HUD notifications, and can block selected weather events. |
-| [ASE-WeekendRates](https://github.com/jamakenjelly/ASE-WeekendRates) | Weekend rate factors that rebase on Genesis mission and map multiplier changes instead of overwriting them. |
 | [ASE-WelcomeMessage](https://github.com/jamakenjelly/ASE-WelcomeMessage) | Sends a configurable welcome chat message to a player on login, with {0} replaced by their character name. |
 | [ASE-WildDinoRecolor](https://github.com/jamakenjelly/ASE-WildDinoRecolor) | Recolors wild dino spawns using only valid ARK Color IDs (skips the 101-200 gap that renders black/invisible). Every region gets its own random pick by... |
 | [ASE-ZenSpyglass](https://github.com/jamakenjelly/ASE-ZenSpyglass) | Shows compact creature level-point stats and player GPS while visibly aiming at a living dino. |
@@ -93,6 +92,7 @@ These run on my servers and are not public - the links only open for me.
 | [ASE-SimpleDino](https://github.com/jamakenjelly/ASE-SimpleDino) | Dino stat display (/show), stat-tag renaming (/renamedino), ranged baby claiming (/claim) with configurable claim settings, a force-cuddle-only... |
 | [ASE-SteamNameMask](https://github.com/jamakenjelly/ASE-SteamNameMask) | Reports a fixed placeholder name to Steam's game-server player list, so A2S_PLAYER scrapers cannot see who is online. In-game names are untouched. |
 | [ASE-StorageLink](https://github.com/jamakenjelly/ASE-StorageLink) | Turns a vault into a sorting hopper for Tek Dedicated Storage. /linkstorage renames the container you are standing at, and from then on anything put in it... |
+| [ASE-WeekendRates](https://github.com/jamakenjelly/ASE-WeekendRates) | Weekend rate factors that rebase on Genesis mission and map multiplier changes instead of overwriting them. |
 
 ### ARK: Survival Ascended (ASA)
 | Plugin | What it does |
