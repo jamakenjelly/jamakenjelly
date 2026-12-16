@@ -93,5 +93,15 @@ These run on my servers and are not public - the links only open for me.
 |---|---|
 | [ASA-CrossChat](https://github.com/jamakenjelly/ASA-CrossChat) | Relays global chat between every server in the cluster via a shared MySQL table. Server name auto-derived from the map. Local chat is never blocked. |
 
+## Other projects (private)
+These are private - the links only open for me.
+
+| Project | What it is |
+|---|---|
+| [ARK-Server-API-3.56-Aquatica-source](https://github.com/jamakenjelly/ARK-Server-API-3.56-Aquatica-source) (private) | My fork of the ArkApi 3.56 server API (Aquatica). |
+| [zens-patch](https://github.com/jamakenjelly/zens-patch) (private) | Zen's server patches. |
+| [Discord-bot-Translator](https://github.com/jamakenjelly/Discord-bot-Translator) (private) | Discord translator bot: DM and panel translation, `!setup` in a channel for buttons, uses MySQL. |
+| [EVE-Log-Translator-intell](https://github.com/jamakenjelly/EVE-Log-Translator-intell) (private) | EVE Online log translator and intel alerts. |
+
 ---
 Browse by game: [ASE repos](https://github.com/jamakenjelly?tab=repositories&q=topic%3Aase) · [ASA repos](https://github.com/jamakenjelly?tab=repositories&q=topic%3Aasa)
