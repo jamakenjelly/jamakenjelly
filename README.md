@@ -12,10 +12,10 @@ ARK server tools: plugins and server managers for my O.W.S.C clusters, shared fo
 ## Manager and plugin source code
 
 All plugin source is kept in one private repo, split by game: [ARK-Plugins-Source](https://github.com/jamakenjelly/ARK-Plugins-Source) (private)
-- [ASE plugins source](https://github.com/jamakenjelly/ARK-Plugins-Source/tree/main/ASE)
-- [ASA plugins source](https://github.com/jamakenjelly/ARK-Plugins-Source/tree/main/ASA)
-- [ASE server manager source](https://github.com/jamakenjelly/ARK-Plugins-Source/tree/main/ASE/ServerManager)
-- [ASA server manager source](https://github.com/jamakenjelly/ARK-Plugins-Source/tree/main/ASA/ServerManager)
+- [ASE plugins source](https://github.com/jamakenjelly/ARK-Plugins-Source/tree/main/ASE) (private)
+- [ASA plugins source](https://github.com/jamakenjelly/ARK-Plugins-Source/tree/main/ASA) (private)
+- [ASE server manager source](https://github.com/jamakenjelly/ARK-Plugins-Source/tree/main/ASE/ServerManager) (private)
+- [ASA server manager source](https://github.com/jamakenjelly/ARK-Plugins-Source/tree/main/ASA/ServerManager) (private)
 
 Each plugin repo below holds the release only (DLL + config).
 
