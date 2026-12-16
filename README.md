@@ -68,7 +68,6 @@ AsaApi.
 |---|---|
 | [ASA-PluginCrashManager](https://github.com/jamakenjelly/ASA-PluginCrashManager) | Saves the world and restarts the server when it crashes (port of the original in ArkServerApi/ASE-Plugins). |
 | [ASA-IdleServerOptimizer](https://github.com/jamakenjelly/ASA-IdleServerOptimizer) | Lowers the tick rate while no one is online to cut idle CPU, without pausing breeding. |
-| [ASA-CrossChat](https://github.com/jamakenjelly/ASA-CrossChat) | Relays global chat between every server in the cluster via a shared MySQL table. Server name auto-derived from the map. Local chat is never blocked. |
 | [ASA-GenesisMissionAutoComplete](https://github.com/jamakenjelly/ASA-GenesisMissionAutoComplete) | Starting a Genesis mission records it as completed for that player, with no loot and without ending the run - they can still play it, fail it, or walk away.... |
 | [ASA-ItemIdDump](https://github.com/jamakenjelly/ASA-ItemIdDump) | Writes the game's master item list (item names and their ID numbers) to item-ids.json once the server has loaded. Read-only. |
 
@@ -88,6 +87,7 @@ These run on my servers and are not public - the links only open for me.
 | [ASE-SteamNameMask](https://github.com/jamakenjelly/ASE-SteamNameMask) | Reports a fixed placeholder name to Steam's game-server player list, so A2S_PLAYER scrapers cannot see who is online. In-game names are untouched. |
 | [ASE-StorageLink](https://github.com/jamakenjelly/ASE-StorageLink) | Turns a vault into a sorting hopper for Tek Dedicated Storage. /linkstorage renames the container you are standing at, and from then on anything put in it... |
 | [ASE-StriderBlacklist](https://github.com/jamakenjelly/ASE-StriderBlacklist) | Controls what an allow-listed dino (default: Tek Strider) is allowed to keep from harvesting. Create a folder in the dino's inventory (default 'harvest')... |
+| [ASA-CrossChat](https://github.com/jamakenjelly/ASA-CrossChat) | Relays global chat between every server in the cluster via a shared MySQL table. Server name auto-derived from the map. Local chat is never blocked. |
 
 ---
 Browse by game: [ASE repos](https://github.com/jamakenjelly?tab=repositories&q=topic%3Aase) · [ASA repos](https://github.com/jamakenjelly?tab=repositories&q=topic%3Aasa)
