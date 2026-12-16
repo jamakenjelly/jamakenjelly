@@ -27,6 +27,7 @@ ArkApi 3.56.
 | [ASE-PluginCrashManager](https://github.com/jamakenjelly/ASE-PluginCrashManager) | Saves the world and restarts the server when it crashes (based on the original in ArkServerApi/ASE-Plugins). |
 | [ASE-IdleServerOptimizer](https://github.com/jamakenjelly/ASE-IdleServerOptimizer) | Lowers the tick rate while no one is online to cut idle CPU, without pausing breeding. |
 | [ASE-NoArtifactCrates](https://github.com/jamakenjelly/ASE-NoArtifactCrates) | Removes cave artifact crates so they can't block passages. |
+| [ASE-DinoGender](https://github.com/jamakenjelly/ASE-DinoGender) | /cg swaps the gender of the tamed dino you are looking at (male to female and back). |
 | [ASE-AllEngrams](https://github.com/jamakenjelly/ASE-AllEngrams) | Learn all engrams the easy way (based on the original in ArkServerApi/ASE-Plugins). |
 | [ASE-ArkEventsRevival](https://github.com/jamakenjelly/ASE-ArkEventsRevival) | Brings back the seasonal events (Fear Evolved, Winter Wonderland, Love Evolved...) with event creatures, bosses, drops and Discord announcements. |
 | [ASE-ExtinctionEventManager](https://github.com/jamakenjelly/ASE-ExtinctionEventManager) | Extinction: cleans up stuck or wandering Orbital Supply Drop / Element Vein Horde creatures, blocks meteor showers, and drops meteors on bases built past the map edge. |
@@ -55,7 +56,6 @@ These run on my servers or are still being built, and are not public yet - the l
 | [CrossChat](https://github.com/jamakenjelly/ASE-CrossChat) | Relays global chat between every server in the cluster via a shared MySQL table. Server name auto-derived from the map. Local chat is never blocked. | Tested and working |
 | [DamageNumbers](https://github.com/jamakenjelly/ASE-DamageNumbers) | Floating damage text coloured per viewer - green for damage you caused, red for everyone else's. Split out of DamageAdjuster; carries only the damage text. | Tested and working |
 | [DeathCacheRetriever](https://github.com/jamakenjelly/ASE-DeathCacheRetriever) | A player recovers their OWN death bag or corpse: the items are moved into their inventory rather than the player teleported to the body. Ownership is read... | Tested and working |
-| [DinoGender](https://github.com/jamakenjelly/ASE-DinoGender) | /cg swaps the gender of the tamed dino you are looking at (male to female and back). Own tribe only; admins can change any tamed dino. Refused while... | Tested and working |
 | [DinoHarvestFilter](https://github.com/jamakenjelly/ASE-DinoHarvestFilter) | Whitelist what an allow-listed dino (default: Tek Strider) is allowed to keep. Create a folder in the dino's inventory (default name 'harvest') and drag in... | Tested and working |
 | [Farm](https://github.com/jamakenjelly/ASE-Farm) | Allows explicitly whitelisted carried dinos to attack and harvest while preventing creature damage. | Tested and working |
 | [FillFertilizer](https://github.com/jamakenjelly/ASE-FillFertilizer) | /fert tops up every owned crop plot in range with Fertilizer, pooled from the player's own inventory and any nearby owned Dung Beetle. Same even-split... | Tested and working |
