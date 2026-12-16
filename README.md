@@ -7,7 +7,7 @@ ARK server tools: plugins and server managers for my O.W.S.C clusters, shared fo
 |---|---|---|
 | ASE | [ASEARKServerManager](https://github.com/jamakenjelly/ASEARKServerManager) | My ARK: Survival Evolved server manager. Latest: 1.1.0.105 - server window icons on the taskbar (ASE square, green PVE / orange PVP), profile edits kept until Save or server start, custom maps kept in every profile. |
 | ASA | [ASAARKServerManager](https://github.com/jamakenjelly/ASAARKServerManager) | My ARK: Survival Ascended server manager. Latest: 1.1.0.204 - server window icons on the taskbar (ASA round, green PVE / orange PVP), profile edits kept until Save or server start, new maps Bjarnheim / Dragontopia / Svartalfheim with Active Map Mod filled in, AsaApi cache watch with Discord messages. |
-| Original | [ServerManagers-source-ase-original](https://github.com/jamakenjelly/ServerManagers-source-ase-original) | The original manager fork (based on Bletch1971's ServerManagers), before the ASA features were merged in. |
+| Original | [ServerManagers-source-ase-original](https://github.com/jamakenjelly/ServerManagers-source-ase-original) | (private) The original manager fork (based on Bletch1971's ServerManagers), before the ASA features were merged in. |
 
 ## Plugin source code
 
