@@ -2,6 +2,12 @@
 
 ARK server tools: plugins and server managers for my O.W.S.C clusters, shared for anyone running their own.
 
+## Other projects
+| Project | Play / use it |
+|---|---|
+| Hawkesford Games - browser games site | [hawkesfordgames.ddns.net:8111](http://hawkesfordgames.ddns.net:8111/) |
+| EVE Trader - EVE Online trading dashboard | [zentrade.ddns.net:5173](http://zentrade.ddns.net:5173/) |
+
 ## Server managers
 | Game | Repo | What it is |
 |---|---|---|
@@ -70,12 +76,6 @@ All plugin source is kept in one private repo, split by game: [ARK-Plugins-Sourc
 - [ASA server manager source](https://github.com/jamakenjelly/ARK-Plugins-Source/tree/main/ASA/ServerManager) (private)
 
 Each plugin repo below holds the release only (DLL + config).
-
-## Other projects
-| Project | Play / use it |
-|---|---|
-| Hawkesford Games - browser games site | [hawkesfordgames.ddns.net:8111](http://hawkesfordgames.ddns.net:8111/) |
-| EVE Trader - EVE Online trading dashboard | [zentrade.ddns.net:5173](http://zentrade.ddns.net:5173/) |
 
 ## Private plugins
 These run on my servers and are not public - the links only open for me.
