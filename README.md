@@ -9,16 +9,6 @@ ARK server tools: plugins and server managers for my O.W.S.C clusters, shared fo
 | ASA | [ASAARKServerManager](https://github.com/jamakenjelly/ASAARKServerManager) | My ARK: Survival Ascended server manager. Latest: 1.1.0.204 - server window icons on the taskbar (ASA round, green PVE / orange PVP), profile edits kept until Save or server start, new maps Bjarnheim / Dragontopia / Svartalfheim with Active Map Mod filled in, AsaApi cache watch with Discord messages. |
 | Original | [ServerManagers-source-ase-original](https://github.com/jamakenjelly/ServerManagers-source-ase-original) | (private) The original manager fork (based on Bletch1971's ServerManagers), before the ASA features were merged in. |
 
-## Manager and plugin source code
-
-All plugin source is kept in one private repo, split by game: [ARK-Plugins-Source](https://github.com/jamakenjelly/ARK-Plugins-Source) (private)
-- [ASE plugins source](https://github.com/jamakenjelly/ARK-Plugins-Source/tree/main/ASE) (private)
-- [ASA plugins source](https://github.com/jamakenjelly/ARK-Plugins-Source/tree/main/ASA) (private)
-- [ASE server manager source](https://github.com/jamakenjelly/ARK-Plugins-Source/tree/main/ASE/ServerManager) (private)
-- [ASA server manager source](https://github.com/jamakenjelly/ARK-Plugins-Source/tree/main/ASA/ServerManager) (private)
-
-Each plugin repo below holds the release only (DLL + config).
-
 ## ARK: Survival Evolved (ASE) plugins
 ArkApi 3.56.
 
@@ -71,6 +61,22 @@ AsaApi.
 | [ASA-GenesisMissionAutoComplete](https://github.com/jamakenjelly/ASA-GenesisMissionAutoComplete) | Starting a Genesis mission records it as completed for that player, with no loot and without ending the run - they can still play it, fail it, or walk away.... |
 | [ASA-ItemIdDump](https://github.com/jamakenjelly/ASA-ItemIdDump) | Writes the game's master item list (item names and their ID numbers) to item-ids.json once the server has loaded. Read-only. |
 
+## Manager and plugin source code
+
+All plugin source is kept in one private repo, split by game: [ARK-Plugins-Source](https://github.com/jamakenjelly/ARK-Plugins-Source) (private)
+- [ASE plugins source](https://github.com/jamakenjelly/ARK-Plugins-Source/tree/main/ASE) (private)
+- [ASA plugins source](https://github.com/jamakenjelly/ARK-Plugins-Source/tree/main/ASA) (private)
+- [ASE server manager source](https://github.com/jamakenjelly/ARK-Plugins-Source/tree/main/ASE/ServerManager) (private)
+- [ASA server manager source](https://github.com/jamakenjelly/ARK-Plugins-Source/tree/main/ASA/ServerManager) (private)
+
+Each plugin repo below holds the release only (DLL + config).
+
+## Other projects
+| Project | Play / use it |
+|---|---|
+| Hawkesford Games - browser games site | [hawkesfordgames.ddns.net:8111](http://hawkesfordgames.ddns.net:8111/) |
+| EVE Trader - EVE Online trading dashboard | [zentrade.ddns.net:5173](http://zentrade.ddns.net:5173/) |
+
 ## Private plugins
 These run on my servers and are not public - the links only open for me.
 
@@ -98,6 +104,8 @@ These are private - the links only open for me.
 
 | Project | What it is |
 |---|---|
+| [hawkesfordgames](https://github.com/jamakenjelly/hawkesfordgames) (private) | Source of Hawkesford Games (site + game server). |
+| [eve-trader](https://github.com/jamakenjelly/eve-trader) (private) | Source of EVE Trader (backend, dashboard and bot). |
 | [zens-patch](https://github.com/jamakenjelly/zens-patch) (private) | Zen's server patches. |
 | [Discord-bot-Translator](https://github.com/jamakenjelly/Discord-bot-Translator) (private) | Discord translator bot: DM and panel translation, `!setup` in a channel for buttons, uses MySQL. |
 | [EVE-Log-Translator-intell](https://github.com/jamakenjelly/EVE-Log-Translator-intell) (private) | EVE Online log translator and intel alerts. |
