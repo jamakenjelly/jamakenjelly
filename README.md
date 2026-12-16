@@ -75,7 +75,6 @@ These run on my servers or are still being built, and are not public yet - the l
 | [PVPVE](https://github.com/jamakenjelly/ASE-PVPVE) | Tribe-wide PVP/PVE modes with shared state, anti-grief protection and protected-base building rules. | Work in progress |
 | [PVPVEBossGuard](https://github.com/jamakenjelly/ASE-PVPVEBossGuard) | Diagnoses and optionally separates PVE and PVP players during boss arena mass teleports. | Work in progress |
 | [ResourcePuller](https://github.com/jamakenjelly/ASE-ResourcePuller) | Create a "pull" folder in a structure's inventory (ARK's own "New Folder" button), drop a blueprint/engram in it, then use /p <amount> - it pulls the raw... | Testing / unavailable |
-| [SaveOnJoin](https://github.com/jamakenjelly/ASE-SaveOnJoin) | Saves the world when a player joins. | Work in progress |
 | [SimpleDino](https://github.com/jamakenjelly/ASE-SimpleDino) | Dino stat display (/show), stat-tag renaming (/renamedino), ranged baby claiming (/claim) with configurable claim settings, a force-cuddle-only... | Testing / unavailable |
 | [SteamNameMask](https://github.com/jamakenjelly/ASE-SteamNameMask) | Reports a fixed placeholder name to Steam's game-server player list, so A2S_PLAYER scrapers cannot see who is online. In-game names are untouched. | Testing / unavailable |
 | [StorageLink](https://github.com/jamakenjelly/ASE-StorageLink) | Turns a vault into a sorting hopper for Tek Dedicated Storage. /linkstorage renames the container you are standing at, and from then on anything put in it... | Testing / unavailable |
