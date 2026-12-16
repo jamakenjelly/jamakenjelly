@@ -1,12 +1,12 @@
 # jamakenjelly
 
-ARK server tools: plugins and server managers for my O.W.S.C clusters, shared for anyone running their own.
-
 ## Other projects
 | Project | Play / use it |
 |---|---|
 | Hawkesford Games - browser games site | [hawkesfordgames.ddns.net:8111](http://hawkesfordgames.ddns.net:8111/) |
 | EVE Trader - EVE Online trading dashboard | [zentrade.ddns.net:5173](http://zentrade.ddns.net:5173/) |
+
+ARK server tools: plugins and server managers for my O.W.S.C clusters, shared for anyone running their own.
 
 ## Server managers
 | Game | Repo | What it is |
