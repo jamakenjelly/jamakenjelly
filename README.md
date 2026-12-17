@@ -93,6 +93,7 @@ These run on my servers and are not public - the links only open for me.
 | [ASE-SteamNameMask](https://github.com/jamakenjelly/ASE-SteamNameMask) | Reports a fixed placeholder name to Steam's game-server player list, so A2S_PLAYER scrapers cannot see who is online. In-game names are untouched. |
 | [ASE-StorageLink](https://github.com/jamakenjelly/ASE-StorageLink) | Turns a vault into a sorting hopper for Tek Dedicated Storage. /linkstorage renames the container you are standing at, and from then on anything put in it... |
 | [ASE-WeekendRates](https://github.com/jamakenjelly/ASE-WeekendRates) | Weekend rate factors that rebase on Genesis mission and map multiplier changes instead of overwriting them. |
+| [ASE-WorldBuffSync](https://github.com/jamakenjelly/ASE-WorldBuffSync) | Genesis 2 mission world buffs (XP, taming, harvesting, breeding, damage...) shared with every server in the cluster, same strength and end time. |
 
 ### ARK: Survival Ascended (ASA)
 | Plugin | What it does |
